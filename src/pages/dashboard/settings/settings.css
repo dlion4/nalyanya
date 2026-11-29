@@ -1,0 +1,7 @@
+:where(.ny-app, body:has(.ny-app)) .page-dash-settings {
+  --module-accent: #6e8564;
+}
+:where(.ny-app, body:has(.ny-app)) .page-dash-settings .ny-module-header {
+  border-bottom: 1px solid var(--color-line);
+  padding-bottom: 22px;
+}

@@ -1,0 +1,346 @@
+@layer base {
+  :where(.ny-app, body:has(.ny-app)), :where(.ny-app, body:has(.ny-app)) * {
+    box-sizing: border-box;
+  }
+  :where(.ny-app, body:has(.ny-app)) {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+  :where(.ny-app, body:has(.ny-app)) {
+    margin: 0;
+    background: var(--color-surface-0);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  :where(.ny-app, body:has(.ny-app)) button, :where(.ny-app, body:has(.ny-app)) a, :where(.ny-app, body:has(.ny-app)) input, :where(.ny-app, body:has(.ny-app)) select, :where(.ny-app, body:has(.ny-app)) textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+  :where(.ny-app, body:has(.ny-app)) button, :where(.ny-app, body:has(.ny-app)) a, :where(.ny-app, body:has(.ny-app)) select {
+    cursor: pointer;
+  }
+  :where(.ny-app, body:has(.ny-app)) button, :where(.ny-app, body:has(.ny-app)) input, :where(.ny-app, body:has(.ny-app)) select, :where(.ny-app, body:has(.ny-app)) textarea {
+    font: inherit;
+  }
+  :where(.ny-app, body:has(.ny-app)) button, :where(.ny-app, body:has(.ny-app)) a {
+    touch-action: manipulation;
+  }
+  :where(.ny-app, body:has(.ny-app)) button {
+    text-align: inherit;
+  }
+  :where(.ny-app, body:has(.ny-app)) button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+  :where(.ny-app, body:has(.ny-app)) button, :where(.ny-app, body:has(.ny-app)) a, :where(.ny-app, body:has(.ny-app)) input, :where(.ny-app, body:has(.ny-app)) select, :where(.ny-app, body:has(.ny-app)) textarea, :where(.ny-app, body:has(.ny-app)) [tabindex] {
+    outline-offset: 4px;
+  }
+  :where(.ny-app, body:has(.ny-app)) :focus-visible {
+    outline: 2px solid #a78332;
+  }
+  :where(.ny-app, body:has(.ny-app)) h1, :where(.ny-app, body:has(.ny-app)) h2, :where(.ny-app, body:has(.ny-app)) h3, :where(.ny-app, body:has(.ny-app)) p {
+    margin: 0;
+  }
+  :where(.ny-app, body:has(.ny-app)) h1, :where(.ny-app, body:has(.ny-app)) h2, :where(.ny-app, body:has(.ny-app)) .ny-display {
+    font-family: var(--font-display);
+    font-weight: 450;
+    letter-spacing: -0.045em;
+  }
+  :where(.ny-app, body:has(.ny-app)) h2 {
+    font-size: 23px;
+    line-height: 1.25;
+  }
+  :where(.ny-app, body:has(.ny-app)) a {
+    color: inherit;
+    text-decoration: none;
+  }
+  :where(.ny-app, body:has(.ny-app)) svg {
+    flex-shrink: 0;
+  }
+  :where(.ny-app, body:has(.ny-app)) img {
+    display: block;
+    max-width: 100%;
+  }
+  :where(.ny-app, body:has(.ny-app)) ::selection {
+    background: #dfe8cf;
+    color: #163c26;
+  }
+}
+@layer components {
+  :where(.ny-app, body:has(.ny-app)) .ny-btn {
+    @apply inline-flex items-center justify-center gap-2 font-semibold transition-all;
+    min-height: 37px;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn:hover {
+    transform: translateY(-1px);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn:active {
+    transform: translateY(0);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-primary {
+    background: var(--color-brand-primary);
+    color: #fff;
+    border: 1px solid var(--color-brand-primary);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-primary:hover {
+    background: #173b29;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-secondary {
+    background: white;
+    border: 1px solid var(--color-line);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-secondary:hover {
+    border-color: #9bad96;
+    background: var(--color-surface-0);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-gold {
+    background: #eadab0;
+    color: #243b29;
+    border: 1px solid #eadab0;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-btn-gold:hover {
+    background: #f4e6c5;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-text-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: var(--color-brand-primary);
+    font-size: 11px;
+    font-weight: 600;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-text-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-icon-button {
+    display: inline-grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+    color: #637165;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-icon-button:hover {
+    background: var(--color-surface-2);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-panel {
+    background: var(--color-surface-1);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-panel);
+    padding: 20px;
+    min-width: 0;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-icon-box {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  :where(.ny-app, body:has(.ny-app)) .tone-sage {
+    background: #e9efe3;
+    color: #59734d;
+  }
+  :where(.ny-app, body:has(.ny-app)) .tone-gold {
+    background: #f5ecd6;
+    color: #99752e;
+  }
+  :where(.ny-app, body:has(.ny-app)) .tone-clay {
+    background: #f3e8dd;
+    color: #a57351;
+  }
+  :where(.ny-app, body:has(.ny-app)) .tone-violet {
+    background: #efebf5;
+    color: #897598;
+  }
+  :where(.ny-app, body:has(.ny-app)) .tone-blue {
+    background: #e6edf2;
+    color: #637f96;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+    font-weight: 650;
+    flex-shrink: 0;
+    letter-spacing: -0.03em;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  :where(.ny-app, body:has(.ny-app)) .avatar-0 {
+    background: #e6ebdb;
+    color: #536b41;
+  }
+  :where(.ny-app, body:has(.ny-app)) .avatar-1 {
+    background: #f1e4d3;
+    color: #77542e;
+  }
+  :where(.ny-app, body:has(.ny-app)) .avatar-2 {
+    background: #e5e0e9;
+    color: #69536d;
+  }
+  :where(.ny-app, body:has(.ny-app)) .avatar-3 {
+    background: #e2eaf0;
+    color: #456079;
+  }
+  :where(.ny-app, body:has(.ny-app)) .avatar-4 {
+    background: #f5e4db;
+    color: #855137;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-eyebrow {
+    font-size: 9px;
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-sparkline {
+    width: 75px;
+    height: 30px;
+    overflow: visible;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-simulated {
+    display: inline-flex;
+    gap: 5px;
+    align-items: center;
+    border: 1px solid #d6c8a4;
+    border-radius: 4px;
+    padding: 3px 6px;
+    color: #856b35;
+    background: #fbf5e8;
+    font-size: 8px;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-empty {
+    padding: 24px;
+    border: 1px dashed var(--color-line);
+    text-align: center;
+    border-radius: 10px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-empty h3 {
+    font-family: var(--font-display);
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-empty p {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-iris-photo {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #1a3024;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgb(9 23 15 / 45%), transparent 45%);
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-shutter {
+    visibility: hidden;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls {
+    position: absolute;
+    bottom: 20px;
+    right: 22px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    z-index: 4;
+    color: white;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls > svg {
+    opacity: 0.8;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls > span {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    font-variant-numeric: tabular-nums;
+    margin-right: 4px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls b {
+    font-weight: 400;
+    opacity: 0.5;
+    padding: 0 2px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls button {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ffffff66;
+    border-radius: 50%;
+    background: #23312426;
+    backdrop-filter: blur(8px);
+    transition: background 0.2s;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-lens-controls button:hover {
+    background: #ffffff35;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.ny-app, body:has(.ny-app)), :where(.ny-app, body:has(.ny-app)) *, :where(.ny-app, body:has(.ny-app))::before, :where(.ny-app, body:has(.ny-app)) *::before, :where(.ny-app, body:has(.ny-app))::after, :where(.ny-app, body:has(.ny-app)) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) {
+  font-size: 18px;
+  scroll-behavior: auto;
+}
+html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) *, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) *::before, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+}
+html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) button:not(.ny-mobile-close), html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-nav-link, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) input, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) select {
+  min-height: 56px;
+}
+html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-main-content {
+  font-size: 17px;
+}
+html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-panel p, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-detail-body p, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-nav-link, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) .ny-btn, html[data-ny-mode="elder"] :where(.ny-app, body:has(.ny-app)) label {
+  font-size: 16px;
+  line-height: 1.7;
+}

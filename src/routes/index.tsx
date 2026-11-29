@@ -7,6 +7,7 @@
 import { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import StubPage from "../pages/home/StubPage";
+import DashboardApp from "../dashboard/DashboardApp";
 import { homeRoutes } from "./home.routes";
 import { authRoutes } from "./auth.routes";
 import { legalRoutes } from "./legal.routes";
@@ -25,6 +26,7 @@ export default function AppRoutes() {
         {homeRoutes}
         {authRoutes}
         {legalRoutes}
+        <Route path="/dashboard/*" element={<DashboardApp />} />
         <Route path="*" element={<StubPage title="Not found" blurb="That page doesn't exist yet. Start at the landing page and walk the tree from the root." />} />
       </Routes>
     </>

@@ -1,0 +1,7 @@
+:where(.ny-app, body:has(.ny-app)) .page-dash-professions {
+  --module-accent: #8b7c64;
+}
+:where(.ny-app, body:has(.ny-app)) .page-dash-professions .ny-module-header {
+  border-bottom: 1px solid var(--color-line);
+  padding-bottom: 22px;
+}

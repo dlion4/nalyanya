@@ -51,4 +51,29 @@
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Dashboard-only tokens (names that do not collide with the marketing theme) */
+  --font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+  --color-hairline: #e6ddc8;
+  --color-brand-primary-soft: #2f6b52;
+  --color-brand-deep: #0f2a20;
+  --color-foundation: #6a4c93;
+  --color-success: #2e7d32;
+  --color-danger: #c62828;
+  --color-warning: #e0a82e;
+  --color-info: #3a7ca5;
+  --color-gen-1: #d4a437;
+  --color-gen-2: #4fae86;
+  --color-gen-3: #e0764a;
+  --color-gen-4: #a284dc;
+  --color-gen-5: #4fc1b0;
+  --color-gen-6: #6fa8dc;
+  --shadow-soft: 0 1px 2px rgb(26 38 24 / 0.06), 0 12px 32px -16px rgb(26 38 24 / 0.22);
+  --shadow-gold: 0 0 0 1px rgb(212 164 55 / 0.4), 0 18px 40px -18px rgb(212 164 55 / 0.6);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-shutter: cubic-bezier(0.65, 0, 0.35, 1);
+  --animate-ny-pulse: ny-pulse 2.4s ease-in-out infinite;
+  --animate-ny-float: ny-float 7s ease-in-out infinite;
+  --animate-ny-rec: ny-rec 1.4s ease-in-out infinite;
+  --animate-ny-fade-up: ny-fade-up 0.7s var(--ease-out-expo) both;
 }

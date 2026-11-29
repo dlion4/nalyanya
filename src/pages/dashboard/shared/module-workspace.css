@@ -1,0 +1,158 @@
+:where(.ny-app, body:has(.ny-app)) .ny-module-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-height: calc(100dvh - 183px);
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-back {
+  align-self: flex-start;
+  color: #65725d;
+  font-size: 11px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 4px 0 9px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-header .ny-eyebrow {
+  color: var(--module-accent, #9b885b);
+  margin-bottom: 9px;
+  font-size: 9px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-header h1 {
+  font-size: clamp(32px, 3.4vw, 49px);
+  line-height: 1.15;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-header > div > p:last-child {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #66715d;
+  max-width: 680px;
+  margin-top: 8px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-header .ny-btn {
+  flex-shrink: 0;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid > button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 10px;
+  border: 1px solid #dce5d4;
+  border-radius: 8px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid strong {
+  font-size: 12px;
+  font-weight: 550;
+  flex: 1;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid > button > svg {
+  color: #67715e;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-member-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 25px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-panel .ny-search-input {
+  max-width: 450px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-event-list-row {
+  max-width: 100%;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-chart-wrap {
+  min-height: 190px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-module-footnote {
+  color: #687060;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: auto;
+  padding: 10px 0;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-remembrance {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 24px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-remembrance > img {
+  width: 100%;
+  aspect-ratio: 1.4;
+  object-fit: cover;
+  border-radius: 8px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-remembrance h2 {
+  font-size: 29px;
+  margin: 8px 0;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-remembrance p:not(.ny-eyebrow) {
+  color: #66725e;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+:where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  :where(.ny-app, body:has(.ny-app)) .ny-module-header {
+    align-items: flex-start;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-header > div > p:last-child {
+    font-size: 12px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-grid {
+    grid-template-columns: 1fr;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid {
+    gap: 7px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid strong {
+    font-size: 10px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid > button {
+    gap: 5px;
+    padding: 8px;
+  }
+}
+@media (max-width: 640px) {
+  :where(.ny-app, body:has(.ny-app)) .ny-module-page {
+    gap: 16px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-header {
+    display: block;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-header .ny-btn {
+    margin-top: 16px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-member-list, :where(.ny-app, body:has(.ny-app)) .ny-remembrance, :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid {
+    grid-template-columns: 1fr;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-page .ny-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid strong {
+    font-size: 12px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-choice-grid > button {
+    padding: 10px;
+  }
+  :where(.ny-app, body:has(.ny-app)) .ny-module-back {
+    font-size: 10px;
+  }
+}

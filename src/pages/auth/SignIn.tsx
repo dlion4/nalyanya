@@ -171,6 +171,10 @@ export default function SignIn() {
           <button type="button" onClick={() => setElderOpen(true)} className="ny-btn shrink-0 bg-brand-accent px-4 py-2.5 text-sm text-brand-primary-deep hover:brightness-105"><KeyRound className="size-4" aria-hidden="true" />See how</button>
         </div>
 
+        <button type="button" onClick={() => navigate("/dashboard")} className="ny-btn-ghost mt-3 w-full text-sm">
+          Dev: open dashboard →
+        </button>
+
         {state === "done" ? (
           <motion.div role="status" initial={{ opacity: 0, y: 14, scale: 0.97 }} animate={{ opacity: 1, y: 0, scale: 1 }}
             className="mt-6 rounded-[1.75rem] border border-brand-primary/25 bg-brand-primary-tint p-6 text-center">

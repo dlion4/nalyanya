@@ -1,0 +1,7 @@
+:where(.ny-app, body:has(.ny-app)) .page-dash-finance-access {
+  --module-accent: #9a825a;
+}
+:where(.ny-app, body:has(.ny-app)) .page-dash-finance-access .ny-module-header {
+  border-bottom: 1px solid var(--color-line);
+  padding-bottom: 22px;
+}
